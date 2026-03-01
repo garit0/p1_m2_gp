@@ -1,0 +1,98 @@
+/* Universal */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* General */
+body {
+  background-color: #0f172a;
+  color: white;
+  line-height: 1.6;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centra horizontalmente */
+}
+
+/* Header */
+#inicio {
+  background-color: rgba(0, 255, 150, 0.1);
+  padding: 30px;
+  text-align: center;
+}
+
+.tagline {
+  color: #94a3b8;
+}
+
+/* Navegación */
+.menu {
+  background-color: #1e293b;
+  text-align: center;
+  padding: 10px;
+}
+
+.menu a {
+  color: #00ffcc;
+  text-decoration: none;
+  margin: 0 15px;
+  display: inline-block;
+}
+
+.menu a:hover {
+  color: hotpink;
+}
+
+/* Secciones */
+.seccion {
+  padding: 30px;
+  text-align: center
+}
+#inicio,
+.menu,
+footer {
+  width: 100%;
+  max-width: 9000px;
+}
+
+h2 {
+  color: #00ffcc;
+  margin-bottom: 15px;
+}
+
+/* Cards */
+.card {
+  background-color: #1e293b;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 4px solid #00ffcc;
+}
+
+/* Botón */
+.btn {
+  background-color: #00ffcc;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background-color: hotpink;
+  color: white;
+  transform: scale(1.08);   /* crece ligeramente */
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #1e293b;
+  color: gray;
+}
+
